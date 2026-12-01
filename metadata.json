@@ -1,0 +1,6 @@
+{
+  "name": "Page Sathi",
+  "description": "Landing-page builder and hosting console with verified Telegram join-request tracking, Meta Pixel/CAPI reporting, manual UPI billing, and protected admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
